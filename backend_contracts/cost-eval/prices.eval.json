@@ -1,0 +1,72 @@
+{
+  "label": "eval baseline (Chainlink USD; gas + OP L1 params from public RPCs)",
+  "timestamp": "2026-06-10",
+  "assetUsd": {
+    "ethereum": 1624.47955,
+    "bitcoin": 61575.65989725,
+    "solana": 64.03181702
+  },
+  "assetUsdSource": {
+    "ethereum": "chainlink@129127208515966891554",
+    "bitcoin": "chainlink@129127208515966882757",
+    "solana": "chainlink@36893488147419106262"
+  },
+  "ethereumL1GasPriceWei": "265959810",
+  "bitcoinSatPerVByte": 4,
+  "solanaPriorityMicroLamports": "0",
+  "backends": [
+    {
+      "id": "ethereum",
+      "label": "Ethereum L1",
+      "stack": "eth-l1",
+      "nativeToken": "ETH",
+      "nativeUsd": 1624.47955,
+      "gasPriceWei": "265959810"
+    },
+    {
+      "id": "optimism",
+      "label": "Optimism",
+      "stack": "op-stack",
+      "nativeToken": "ETH",
+      "nativeUsd": 1624.47955,
+      "gasPriceWei": "1000294",
+      "ecotone": {
+        "baseFeeScalar": "5227",
+        "blobBaseFeeScalar": "1014213",
+        "l1BaseFeeWei": "284746662",
+        "blobBaseFeeWei": "15635533"
+      }
+    },
+    {
+      "id": "base",
+      "label": "Base",
+      "stack": "op-stack",
+      "nativeToken": "ETH",
+      "nativeUsd": 1624.47955,
+      "gasPriceWei": "6000000",
+      "ecotone": {
+        "baseFeeScalar": "2269",
+        "blobBaseFeeScalar": "1055762",
+        "l1BaseFeeWei": "280814836",
+        "blobBaseFeeWei": "15635533"
+      }
+    },
+    {
+      "id": "arbitrum",
+      "label": "Arbitrum One",
+      "stack": "arbitrum",
+      "nativeToken": "ETH",
+      "nativeUsd": 1624.47955,
+      "gasPriceWei": "20240000"
+    },
+    {
+      "id": "sapphire",
+      "label": "Oasis Sapphire",
+      "stack": "sapphire",
+      "nativeToken": "ROSE",
+      "nativeUsd": 0.00620333,
+      "nativeUsdFallback": true,
+      "gasPriceWei": "100000000000"
+    }
+  ]
+}

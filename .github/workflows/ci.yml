@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  signing-committee:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: signing_committee
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+      - uses: foundry-rs/foundry-toolchain@v1
+      - run: cargo build --locked
+      # Unit tests run here; the live committee e2e is #[ignore] (needs anvil +
+      # the committee binary) and is run on demand with `make e2e`.
+      - run: cargo test --locked
+      - run: forge build
+
+  backend-contracts:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend_contracts
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: backend_contracts/package-lock.json
+      - run: npm ci
+      # Generate the TypeChain contract types so the type-check sees them.
+      - run: npx hardhat compile
+      - run: npx tsc --noEmit
+      - run: npm run format:check
+      # Runs the full Mocha suite; the real-committee/devnet/public-testnet
+      # tests skip without their infrastructure. Run those locally with the
+      # test:real-committee:* and test:solana-devnet npm scripts.
+      - run: npm test

@@ -1,0 +1,6 @@
+# Live working output and ad-hoc snapshots. The committed eval baseline
+# (prices.eval.json + eval-results/) and prices.example.json are tracked.
+results/
+prices*.json
+!prices.example.json
+!prices.eval.json

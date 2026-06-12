@@ -1,0 +1,16 @@
+# Generated build output and dependencies (mirror .gitignore).
+node_modules/
+dist/
+bundle/
+artifacts/
+cache/
+types/
+coverage/
+tmp/
+package-lock.json
+
+# Cost-eval data snapshots: generated JSON/markdown, compared byte-for-byte by
+# the reproducibility test - reformatting them would break it.
+cost-eval/eval-results/
+cost-eval/results/
+cost-eval/prices*.json

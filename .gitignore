@@ -1,0 +1,16 @@
+signing_committee/target/
+signing_committee/cache/
+signing_committee/out/
+signing_committee/broadcast/
+signing_committee/tmp/
+signing_committee/secrets/
+signing_committee/.env
+signing_committee/*.log
+
+backend_contracts/node_modules/
+backend_contracts/dist/
+backend_contracts/bundle/
+backend_contracts/artifacts/
+backend_contracts/cache/
+backend_contracts/types/
+backend_contracts/coverage/

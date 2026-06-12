@@ -1,0 +1,106 @@
+{
+  "capturedAt": "2026-06-10",
+  "feesWei": {
+    "optimism": {
+      "ethereum": {
+        "deploy.blockHashOracle": "24764775573",
+        "deploy.provethVerifier": "134217984257",
+        "deploy.txSerializer": "83859230966",
+        "deploy.bridgeOracle": "155736073992",
+        "deploy.asset": "243253677766",
+        "registerEncumberedAccount": "3839396514",
+        "deposit.mint": "24668425918",
+        "lockWithdrawal": "3889016875",
+        "finalizeWithdrawal": "25310756954"
+      },
+      "bitcoin": {
+        "deploy.blockHashOracle": "13042234150",
+        "deploy.bridgeOracle": "264611184743",
+        "deploy.asset": "243221561215",
+        "registerEncumberedAccount": "3839396514",
+        "deposit.mint": "22548733496",
+        "lockWithdrawal": "3839396514",
+        "finalizeWithdrawal": "24154561088"
+      },
+      "solana": {
+        "deploy.transactionLib": "241904782589",
+        "deploy.bridgeOracle": "220515159061",
+        "deploy.asset": "243221561215",
+        "setDurableNonce": "3839396514",
+        "registerEncumberedAccount": "3839396514",
+        "submitFinalized": "9091898273",
+        "deposit.mint": "8128401718",
+        "lockWithdrawal": "3839396514",
+        "finalizeWithdrawal": "9766345862"
+      }
+    },
+    "base": {
+      "ethereum": {
+        "deploy.blockHashOracle": "16977678239",
+        "deploy.provethVerifier": "92014149046",
+        "deploy.txSerializer": "57490326797",
+        "deploy.bridgeOracle": "106766037380",
+        "deploy.asset": "166764389184",
+        "registerEncumberedAccount": "2632127170",
+        "deposit.mint": "16911625008",
+        "lockWithdrawal": "2666144782",
+        "finalizeWithdrawal": "17351979884"
+      },
+      "bitcoin": {
+        "deploy.blockHashOracle": "8941201759",
+        "deploy.bridgeOracle": "181406188799",
+        "deploy.asset": "166742371440",
+        "registerEncumberedAccount": "2632127170",
+        "deposit.mint": "15458453919",
+        "lockWithdrawal": "2632127170",
+        "finalizeWithdrawal": "16559341108"
+      },
+      "solana": {
+        "deploy.transactionLib": "165839643945",
+        "deploy.bridgeOracle": "151175826587",
+        "deploy.asset": "166742371440",
+        "setDurableNonce": "2632127170",
+        "registerEncumberedAccount": "2632127170",
+        "submitFinalized": "6233019274",
+        "deposit.mint": "5572486961",
+        "lockWithdrawal": "2632127170",
+        "finalizeWithdrawal": "6695391894"
+      }
+    }
+  },
+  "arbL1Gas": {
+    "arbitrum": {
+      "ethereum": {
+        "deploy.blockHashOracle": "4022",
+        "deploy.provethVerifier": "17274",
+        "deploy.txSerializer": "11055",
+        "deploy.bridgeOracle": "20153",
+        "deploy.asset": "31694",
+        "registerEncumberedAccount": "870",
+        "deposit.mint": "4350",
+        "lockWithdrawal": "1032",
+        "finalizeWithdrawal": "4487"
+      },
+      "bitcoin": {
+        "deploy.blockHashOracle": "2470",
+        "deploy.bridgeOracle": "33945",
+        "deploy.asset": "31685",
+        "registerEncumberedAccount": "870",
+        "deposit.mint": "4130",
+        "lockWithdrawal": "1030",
+        "finalizeWithdrawal": "4327"
+      },
+      "solana": {
+        "deploy.transactionLib": "31212",
+        "deploy.bridgeOracle": "28843",
+        "deploy.asset": "31628",
+        "setDurableNonce": "1186",
+        "registerEncumberedAccount": "869",
+        "submitFinalized": "2075",
+        "deposit.mint": "1929",
+        "lockWithdrawal": "1030",
+        "finalizeWithdrawal": "2124"
+      }
+    }
+  }
+}

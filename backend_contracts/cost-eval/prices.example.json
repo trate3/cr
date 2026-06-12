@@ -1,0 +1,67 @@
+{
+  "label": "example snapshot (illustrative, not live)",
+  "timestamp": "2026-06-10",
+  "assetUsd": {
+    "ethereum": 3000,
+    "bitcoin": 60000,
+    "solana": 150
+  },
+  "ethereumL1GasPriceWei": "10000000000",
+  "bitcoinSatPerVByte": 8,
+  "solanaPriorityMicroLamports": "10000",
+  "backends": [
+    {
+      "id": "ethereum",
+      "label": "Ethereum L1",
+      "stack": "eth-l1",
+      "nativeToken": "ETH",
+      "nativeUsd": 3000,
+      "gasPriceWei": "10000000000"
+    },
+    {
+      "id": "optimism",
+      "label": "Optimism",
+      "stack": "op-stack",
+      "nativeToken": "ETH",
+      "nativeUsd": 3000,
+      "gasPriceWei": "1000000",
+      "ecotone": {
+        "l1BaseFeeWei": "10000000000",
+        "blobBaseFeeWei": "1000000000",
+        "baseFeeScalar": "1101",
+        "blobBaseFeeScalar": "659851"
+      }
+    },
+    {
+      "id": "base",
+      "label": "Base",
+      "stack": "op-stack",
+      "nativeToken": "ETH",
+      "nativeUsd": 3000,
+      "gasPriceWei": "5000000",
+      "ecotone": {
+        "l1BaseFeeWei": "10000000000",
+        "blobBaseFeeWei": "1000000000",
+        "baseFeeScalar": "1101",
+        "blobBaseFeeScalar": "659851"
+      }
+    },
+    {
+      "id": "arbitrum",
+      "label": "Arbitrum One",
+      "stack": "arbitrum",
+      "nativeToken": "ETH",
+      "nativeUsd": 3000,
+      "gasPriceWei": "10000000"
+    },
+    {
+      "id": "sapphire",
+      "label": "Oasis Sapphire",
+      "stack": "sapphire",
+      "nativeToken": "ROSE",
+      "nativeUsd": 0.05,
+      "nativeUsdFallback": true,
+      "gasPriceWei": "100000000000"
+    }
+  ]
+}
